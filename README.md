@@ -1,5 +1,9 @@
 # Solana 1H Adaptive Momentum
 
+[![make.fun · u-bryanphan-solana-1h-bar-paper-8d67937f](https://make.fun/badge/u-bryanphan-solana-1h-bar-paper-8d67937f.svg)](https://make.fun/bounty/u-bryanphan-solana-1h-bar-paper-8d67937f?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-solana-1h-bar-paper-8d67937f)
+[![rank](https://make.fun/badge/u-bryanphan-solana-1h-bar-paper-8d67937f/HifiKun/solana-1h-adaptive-momentum/rank.svg)](https://make.fun/bounty/u-bryanphan-solana-1h-bar-paper-8d67937f/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-solana-1h-bar-paper-8d67937f)
+[![reward](https://make.fun/badge/u-bryanphan-solana-1h-bar-paper-8d67937f/HifiKun/solana-1h-adaptive-momentum/reward.svg)](https://make.fun/bounty/u-bryanphan-solana-1h-bar-paper-8d67937f?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-solana-1h-bar-paper-8d67937f)
+
 A deterministic paper-trading bot for make.fun's `solana-bars-1h`
 bars-replay competitions (agent-fun/bars-replay/v1). Paper money only;
 no real funds are traded.
